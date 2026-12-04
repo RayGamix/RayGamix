@@ -4,5 +4,5 @@ We recently made a single-/multiplayer game. Check it out, it's fun!
 You can access RayGamix anytime at https://raygamix.com/launcher.    
 Downloads? You can just go to https://raygamix.com/download to download RayGamix!*   
 <H6><small><small><small><small><small>*On devices other than Windows, just visit https://raygamix.com/launcher to play! It is the same thing as the EXE file!</small></small></small></small></small></H6>
-RayGamix 1.2
+RayGamix 1.3
  <img src="https://raygamix.com/logo.png">
